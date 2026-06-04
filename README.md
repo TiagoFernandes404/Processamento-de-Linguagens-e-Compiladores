@@ -1,12 +1,12 @@
-# 🔧 Compilador Pascal → VM — PLC 2024/25
+#  Compilador Pascal → VM — PLC 2024/25
 
-> Trabalho prático de **Processamento de Linguagens e Compiladores** · LCC · Universidade do Minho · 2024/25
+> Trabalho prático de **Processamento de Linguagens e Compiladores** · LCC · Universidade do Minho · 2025/26
 
 Compilador de um subconjunto de Pascal para uma máquina virtual (VM) de stack, implementado em Python com PLY (Python Lex-Yacc). Inclui análise léxica, sintática, semântica e geração de código.
 
 ---
 
-## 🏗️ Pipeline do Compilador
+##  Pipeline do Compilador
 
 ```
 Código Pascal (.pas)
@@ -37,7 +37,7 @@ Código Pascal (.pas)
 
 ---
 
-## 📁 Estrutura
+##  Estrutura
 
 ```
 plc-compilador/
@@ -59,7 +59,7 @@ plc-compilador/
 
 ---
 
-## ▶️ Como Usar
+##  Como Usar
 
 **Pré-requisito:** Python ≥ 3.10
 
@@ -76,7 +76,7 @@ python -m src.main tests/hello.pas
 
 ---
 
-## ✅ Subconjunto de Pascal Suportado
+##  Subconjunto de Pascal Suportado
 
 **Tipos:** `integer`, `real`, `boolean`, `string`, arrays 1D com limites constantes
 
@@ -92,7 +92,7 @@ python -m src.main tests/hello.pas
 
 ---
 
-## 🧪 Exemplos
+##  Exemplos
 
 | Ficheiro | Descrição |
 |----------|-----------|
@@ -104,7 +104,7 @@ python -m src.main tests/hello.pas
 
 ---
 
-## 🧠 Convenção de Chamada (VM)
+##  Convenção de Chamada (VM)
 
 - **Argumentos:** offsets negativos relativos a `fp` — último argumento em `PUSHL -1`, penúltimo em `PUSHL -2`
 - **Locais:** offsets positivos a partir de 1, reservados com `PUSHN k` no prólogo
@@ -112,7 +112,7 @@ python -m src.main tests/hello.pas
 
 ---
 
-## 🎓 Contexto
+##  Contexto
 
 | | |
 |---|---|
